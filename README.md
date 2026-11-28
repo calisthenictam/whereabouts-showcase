@@ -33,6 +33,20 @@ I wanted the information to live in **one shared place, inside the tool everyone
 
 ---
 
+## 🧭 Where It Lives in Outlook
+
+Whereabouts sits **inside Outlook as a side panel**, right next to your email. There's nothing to install on your computer and no new app to open.
+
+![Whereabouts inside Outlook](screenshots/08-in-outlook.png)
+
+1. Open any email and click **Apps → Whereabouts**.
+2. The panel opens on the right: the team for today, with live statuses.
+3. **Pin** it to keep it open while you move between emails.
+
+<sub>Illustration with fictional colleagues and emails.</sub>
+
+---
+
 ## ✨ Key Features
 
 ### 👥 See the team

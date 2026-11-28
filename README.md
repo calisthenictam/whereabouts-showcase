@@ -174,6 +174,7 @@ The project ran as a series of small, testable steps, each tested in a browser p
 
 - `README.md`: this overview
 - `screenshots/`: app screenshots, taken in **demo mode** with fictional colleagues
+- `LICENSE`: MIT License
 
 *Source code: private repository (available on request).*
 

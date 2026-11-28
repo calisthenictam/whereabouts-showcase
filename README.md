@@ -39,8 +39,8 @@ Whereabouts sits **inside Outlook as a side panel**, right next to your email. T
 
 ![Whereabouts inside Outlook](screenshots/08-in-outlook.png)
 
-1. Open any email and click **Apps → Whereabouts**.
-2. The panel opens on the right: the team for today, with live statuses.
+1. Open any email and click **Apps** in the toolbar. A small list of your add-ins opens: choose **Whereabouts**.
+2. Whereabouts opens as a **side panel** on the right (*Apps › Whereabouts*): the team for today, with live statuses.
 3. **Pin** it to keep it open while you move between emails.
 
 <sub>Illustration with fictional colleagues and emails.</sub>

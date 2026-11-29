@@ -9,9 +9,9 @@ Colleagues share which days and hours they work, and whether they are **on-site*
 
 ## 🎬 Feature Tour (1 min, with voice-over)
 
-[![Whereabouts feature tour](video/whereabouts-preview.gif)](video/whereabouts-feature-tour.mp4)
+[![Whereabouts feature tour](video/whereabouts-preview.gif)](https://youtu.be/ZdXLUL23Qao)
 
-▶️ **[Watch the full video with sound](video/whereabouts-feature-tour.mp4)** (64 s): opening it in Outlook, the Team view, split days, several days at once, a colleague's calendar and Notify team.
+▶️ **[Watch the full video with sound on YouTube](https://youtu.be/ZdXLUL23Qao)** (64 s): opening it in Outlook, the Team view, split days, several days at once, a colleague's calendar and Notify team.
 
 <sub>Voice-over generated with ElevenLabs. All colleagues in the video are fictional demo data.</sub>
 

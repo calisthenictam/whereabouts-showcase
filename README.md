@@ -7,6 +7,14 @@ Colleagues share which days and hours they work, and whether they are **on-site*
 
 > 🔒 The source code lives in a private repository. This page shows what the project does, how it is built, and the problems I solved along the way. Happy to walk through the code on request.
 
+## 🎬 Feature Tour (1 min, with voice-over)
+
+[![Whereabouts feature tour](video/whereabouts-preview.gif)](video/whereabouts-feature-tour.mp4)
+
+▶️ **[Watch the full video with sound](video/whereabouts-feature-tour.mp4)** (64 s): opening it in Outlook, the Team view, split days, several days at once, a colleague's calendar and Notify team.
+
+<sub>Voice-over generated with ElevenLabs. All colleagues in the video are fictional demo data.</sub>
+
 ---
 
 ## 🎯 Problem I Solved
@@ -174,6 +182,7 @@ The project ran as a series of small, testable steps, each tested in a browser p
 
 - `README.md`: this overview
 - `screenshots/`: app screenshots, taken in **demo mode** with fictional colleagues
+- `video/`: feature tour video (MP4), preview GIF and the voice-over script
 - `LICENSE`: MIT License
 
 *Source code: private repository (available on request).*

@@ -5,7 +5,9 @@
 **Whereabouts** is an Outlook add-in that answers one everyday question in a hybrid workplace: **"Who's in the office today?"**
 Colleagues share which days and hours they work, and whether they are **on-site**, **remote**, **away** for a while, or **not working**. Everyone sees the whole team at a glance, in a side panel right inside Outlook, with no new app, no new password and no extra email.
 
-> 💻 **Source code:** [calisthenictam/whereabouts](https://github.com/calisthenictam/whereabouts) (MIT License). This page shows what the project does, how it is built, and the problems I solved along the way.
+> ▶️ **[Try the live demo](https://calisthenictam.github.io/whereabouts/)** (no sign-in, fictional colleagues) · 💻 **Source code:** [calisthenictam/whereabouts](https://github.com/calisthenictam/whereabouts) (MIT License)
+>
+> This page shows what the project does, how it is built, and the problems I solved along the way.
 
 ## 🎬 Feature Tour (1 min, with voice-over)
 

@@ -5,7 +5,7 @@
 **Whereabouts** is an Outlook add-in that answers one everyday question in a hybrid workplace: **"Who's in the office today?"**
 Colleagues share which days and hours they work, and whether they are **on-site**, **remote**, **away** for a while, or **not working**. Everyone sees the whole team at a glance, in a side panel right inside Outlook, with no new app, no new password and no extra email.
 
-> 🔒 The source code lives in a private repository. This page shows what the project does, how it is built, and the problems I solved along the way. Happy to walk through the code on request.
+> 💻 **Source code:** [calisthenictam/whereabouts](https://github.com/calisthenictam/whereabouts) (MIT License). This page shows what the project does, how it is built, and the problems I solved along the way.
 
 ## 🎬 Feature Tour (1 min, with voice-over)
 
@@ -143,7 +143,7 @@ The project ran as a series of small, testable steps, each tested in a browser p
    - Email/password and anonymous sign-ups are switched off, and anonymous visitors get no table rights at all.
    - Only the **publishable** key reaches the browser. The build **refuses** to run if a secret key is configured by mistake.
    - **Minimal Outlook permission** (`ReadItem`); the add-in never reads or sends mail on its own.
-4. **Production setup.** Private repository → Cloudflare Pages (auto-deploy) → Supabase → Microsoft Entra app registration → manifest validated → tested in Outlook.
+4. **Production setup.** GitHub repository → Cloudflare Pages (auto-deploy) → Supabase → Microsoft Entra app registration → manifest validated → tested in Outlook.
 5. **Quality passes.** Two independent code reviews plus my own testing found and fixed issues such as session expiry, sign-out scope, time-zone/midnight handling, keyboard focus and accessibility.
 
 ### 🧠 Challenges I Ran Into (and how I solved them)
@@ -185,7 +185,7 @@ The project ran as a series of small, testable steps, each tested in a browser p
 - `video/`: feature tour video (MP4), preview GIF and the voice-over script
 - `LICENSE`: MIT License
 
-*Source code: private repository (available on request).*
+*Source code: [calisthenictam/whereabouts](https://github.com/calisthenictam/whereabouts).*
 
 ## Skills Demonstrated
 
